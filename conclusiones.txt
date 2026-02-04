@@ -1,0 +1,25 @@
+CONCLUSIONES Y HALLAZGOS - Parabank (Serenity BDD + Screenplay)
+==============================================================
+
+1) Se implementó una automatización E2E para Parabank cubriendo:
+   - Registro de usuario exitoso
+   - Inicio de sesión exitoso
+
+2) El proyecto se estructuró aplicando el patrón Screenplay:
+   - Tasks para acciones
+   - Questions para validaciones
+   - Step Definitions para orquestación de escenarios
+   - Runner para ejecución con Serenity + Cucumber
+
+3) Hallazgos técnicos:
+   - Para ejecutar correctamente con Screenplay Actors fue necesario inicializar el escenario
+     (setTheStage) antes de usar OnStage.theActorCalled.
+   - Se observan advertencias de CDP por versión de Chrome, pero no impiden la ejecución.
+
+4) Evidencia:
+   - La ejecución genera reportes de Serenity en:
+     target/site/serenity/index.html
+
+Conclusión:
+El flujo E2E quedó automatizado de forma reproducible y documentada, incluyendo instrucciones
+de ejecución, estructura del proyecto y reporte de resultados con Serenity.
